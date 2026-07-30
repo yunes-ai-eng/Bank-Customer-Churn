@@ -276,6 +276,7 @@ pip install -r requirements.txt
 ```
 
 Run the Streamlit application
+Live dashboard: https://bank-customer-churn-mqsknblqrt6pmsrbxsufrm.streamlit.app/?spm=a2ty_o01.29997173.0.0.504a55fb2aF0oG
 
 ```bash
 streamlit run app/app.py
