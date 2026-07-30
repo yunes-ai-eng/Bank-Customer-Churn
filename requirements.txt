@@ -1,6 +1,4 @@
-
 # Bank Customer Churn Prediction - Requirements
-
 
 # Core Data Science
 pandas==2.0.3
