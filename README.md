@@ -281,6 +281,9 @@ Live dashboard: https://bank-customer-churn-mqsknblqrt6pmsrbxsufrm.streamlit.app
 Research Paper link
 https://github.com/yunes-ai-eng/Bank-Customer-Churn/blob/main/Research%20Paper.pdf
 
+Project Feedback video link
+https://studio.youtube.com/video/dZshh5f1Fsw/edit
+
 Github Repository Link
 https://github.com/yunes-ai-eng/Bank-Customer-Churn
 ```bash
